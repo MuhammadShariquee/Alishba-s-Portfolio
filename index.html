@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alishba Aziz — AI & Computer Vision Engineer · Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Alishba Aziz, a third-year BS Software Engineering student at the University of Sindh building computer vision, AI and full-stack systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B0C0C;--card:#121414;--el:#181A1A;--line:#262929;--line2:#383C3C;--t1:#F2F4F4;--t2:#A3A7A7;--t3:#767A7A;--amb:#E5434F;--amb-d:#C8102E;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--t2);font:400 16px/1.7 'DM Sans',sans-serif;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amb);outline-offset:3px}
+.w{max-width:80rem;margin:0 auto;padding:0 clamp(1.1rem,4vw,3rem)}
+h1,h2,h3{font-family:Montserrat,sans-serif;color:var(--t1);margin:0;line-height:1.05;letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,4.5vw,3rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
+.m{font-family:'JetBrains Mono',monospace;font-size:.78rem}
+.amb{color:var(--amb)}.t3{color:var(--t3)}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0;border-top:1px solid var(--line)}
+.hd{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:baseline;margin-bottom:2.5rem}
+.hd p{margin:0;max-width:34rem}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,12,12,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header .w{height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:800 1rem Montserrat;color:var(--t1);text-decoration:none;letter-spacing:.02em}
+nav{display:flex;gap:1.6rem}nav a{text-decoration:none;font-size:.85rem;font-weight:600;color:var(--t2);padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{color:var(--t1);border-color:var(--amb)}
+#mb{display:none;background:none;border:1px solid var(--line2);color:var(--t1);padding:.5rem .8rem;font:inherit}
+@media(max-width:940px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);flex-direction:column;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}nav.open{display:flex}#mb{display:block}}
+.btn{display:inline-block;padding:.85rem 1.4rem;font:600 .9rem 'DM Sans';text-decoration:none;border:1px solid var(--line2);color:var(--t1);background:none;cursor:pointer}
+.btn.p{background:var(--amb-d);color:#fff;border-color:var(--amb-d)}.btn:hover{border-color:var(--amb)}.btn.p:hover{background:var(--t1);border-color:var(--t1);color:#0B0C0C}
+/* hero */
+#top{position:relative;overflow:hidden;padding:calc(64px + 2.5rem) 0 2rem;border:0;min-height:100svh;display:flex;align-items:center}
+.hero{position:relative;z-index:1;max-width:none;margin:0;padding-left:clamp(1.25rem,6vw,7rem);padding-right:clamp(1.25rem,4vw,3rem)}.hero>div{max-width:min(44rem,60vw)}
+h1{font-size:clamp(2.7rem,8.6vw,8.2rem);font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.045em;margin-left:-.04em}
+.tag{font:600 clamp(1.2rem,2.6vw,2rem) Montserrat;color:var(--t1);margin:2rem 0 1rem;letter-spacing:-.02em}
+.roles{color:var(--amb);font:600 .8rem 'JetBrains Mono';letter-spacing:.12em}
+.stat{display:inline-flex;gap:.6rem;align-items:center;margin-bottom:1.4rem;color:var(--t2)}
+.stat i{width:8px;height:8px;border-radius:50%;background:var(--amb);animation:p 2s infinite}
+@keyframes p{50%{opacity:.3}}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+/* work */
+.proj{display:grid;grid-template-columns:5fr 6fr;gap:clamp(1.5rem,4vw,3.5rem);padding:3rem 0;border-top:1px solid var(--line)}
+.proj:nth-child(even){grid-template-columns:6fr 5fr}.proj:nth-child(even) .vis{order:-1}
+@media(max-width:860px){.proj,.proj:nth-child(even){grid-template-columns:1fr}.proj:nth-child(even) .vis{order:0}}
+.st{display:inline-block;border:1px solid var(--amb);color:var(--amb);padding:.1rem .55rem;margin:.5rem 0}
+.proj dl{margin:1.2rem 0 0;display:grid;gap:.8rem}.proj dt{color:var(--t1);font-weight:600;font-size:.9rem}.proj dd{margin:0;font-size:.95rem}
+.vis{background:var(--card);border:1px solid var(--line);padding:1.3rem;align-self:start}
+.cap{color:var(--t3);margin:.9rem 0 0}
+.flow{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.flow span{border:1px solid var(--line2);padding:.4rem .6rem;color:var(--t1)}.flow b{color:var(--amb);font-weight:400}
+.big{font:800 clamp(2.4rem,6vw,3.8rem) Montserrat;color:var(--t1);letter-spacing:-.04em;line-height:1}
+.tech{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}.tech span{color:var(--t2);border:1px solid var(--line);padding:.1rem .5rem}
+.links a{margin-right:1rem}
+.cmp{display:grid;gap:.6rem}.cmp div{background:var(--el);padding:.7rem .9rem;border-left:2px solid var(--line2)}.cmp .d{border-color:var(--amb)}
+/* exp */
+.row{display:grid;grid-template-columns:11rem 1fr;gap:1rem 2rem;padding:1.6rem 0;border-top:1px solid var(--line)}
+@media(max-width:700px){.row{grid-template-columns:1fr}}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem 2rem;margin-top:1rem}
+.cols h4{margin:0 0 .3rem;color:var(--t1);font-size:.9rem}.cols ul{margin:0;padding-left:1.1rem;font-size:.92rem}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:0}
+.sk div{padding:1.4rem;border:1px solid var(--line);margin:0 -1px -1px 0}
+.sk h3{margin-bottom:.5rem}.sk .core{color:var(--t1);font-weight:600}
+.sk p{margin:.3rem 0 0;font-size:.92rem}
+/* two col */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem)}@media(max-width:800px){.two{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left;padding:.7rem .8rem;border-bottom:1px solid var(--line)}th{color:var(--amb);font-weight:600}td:first-child{color:var(--t1)}
+.q{font:600 clamp(1.3rem,3vw,2rem) Montserrat;color:var(--t1);letter-spacing:-.02em;line-height:1.25;margin:0}
+.phil{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem 2rem}.phil b{display:block;color:var(--t1);font:600 1.05rem Montserrat}.phil p{margin:.3rem 0 0;font-size:.92rem}
+/* form */
+form{display:grid;gap:1rem}label{display:grid;gap:.3rem;color:var(--t1);font-size:.88rem;font-weight:600}
+input,textarea{background:var(--bg);border:1px solid var(--line2);color:var(--t1);padding:.75rem;font:inherit}
+input:focus,textarea:focus{border-color:var(--amb);outline:none}
+[aria-invalid=true]{border-color:#e06c5a}
+#msg{min-height:1.5rem;margin:0}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--t3)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0;-webkit-mask-image:radial-gradient(ellipse 75% 95% at 68% 50%,#000 38%,transparent 100%);mask-image:radial-gradient(ellipse 75% 95% at 68% 50%,#000 38%,transparent 100%)}@media(max-width:900px){#cv{opacity:.55;-webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 72%,#000 35%,transparent 100%);mask-image:radial-gradient(ellipse 90% 70% at 50% 72%,#000 35%,transparent 100%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stat i{animation:none}}
+#top{padding-bottom:5rem}
+#cv{-webkit-mask-image:linear-gradient(90deg,transparent 16%,#000 46%);mask-image:linear-gradient(90deg,transparent 16%,#000 46%)}
+.cue{position:absolute;left:clamp(1.25rem,6vw,7rem);bottom:1.8rem;z-index:2;color:var(--t3);text-decoration:none;display:flex;align-items:center;gap:.8rem}
+.cue::after{content:"";width:3.5rem;height:1px;background:var(--amb)}.cue:hover{color:var(--amb)}
+@media(max-width:900px){#top{align-items:flex-start;padding-top:calc(64px + 1.5rem)}.hero>div{max-width:100%}.hero>div>p:not(.tag):not(.roles),.hero>div>.cta~p{max-width:30rem}
+#cv{opacity:.85;-webkit-mask-image:linear-gradient(180deg,transparent 30%,#000 62%);mask-image:linear-gradient(180deg,transparent 30%,#000 62%)}.cue{display:none}}
+#top{display:block;padding:0;min-height:100svh}
+.hz{position:relative;z-index:2;min-height:100svh;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto;column-gap:2rem;padding:calc(64px + 2rem) clamp(1.25rem,5vw,5rem) 2.2rem}
+.hz .stat{grid-column:1/-1;margin:0}
+.hm{grid-column:1/-1;align-self:center;padding-bottom:3vh}
+.hm h1{font:800 clamp(1.3rem,2.6vw,2.4rem) Montserrat;letter-spacing:.04em;margin:0 0 1.2rem;line-height:1.1}
+.hm .tag{font:700 clamp(2.5rem,7.6vw,7.2rem) Montserrat;line-height:.98;letter-spacing:-.045em;margin:0;color:var(--t1)}
+.hl{align-self:end;max-width:27rem}.hl p{margin:0}.hl .cta{margin-top:1.3rem}
+.hr{align-self:end;text-align:right}.hr .roles{margin:0 0 1rem;line-height:1.9}.hr .m{margin:0}
+#cv{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.22) 0,#000 42%);mask-image:linear-gradient(90deg,rgba(0,0,0,.22) 0,#000 42%)}
+@media(max-width:900px){.hz{grid-template-columns:1fr;grid-template-rows:auto auto 1fr auto auto;padding-top:calc(64px + 1.4rem)}
+.hm{grid-row:2;align-self:start;margin-top:1.6rem;padding:0}.hm .tag{font-size:clamp(2.3rem,11.5vw,3.6rem)}
+.hl{grid-row:4;max-width:100%}.hr{grid-row:5;text-align:left;margin-top:1.4rem}.hr .roles{font-size:.7rem;line-height:1.7}
+#cv{opacity:.8;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.3) 0,#000 38%,#000 62%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(180deg,rgba(0,0,0,.3) 0,#000 38%,#000 62%,rgba(0,0,0,.35) 100%)}}
+.hz{padding-left:max(clamp(1.1rem,4vw,3rem),calc((100% - 80rem)/2 + clamp(1.1rem,4vw,3rem)));padding-right:max(clamp(1.1rem,4vw,3rem),calc((100% - 80rem)/2 + clamp(1.1rem,4vw,3rem)))}
+.hm{align-self:end;padding-bottom:clamp(2.2rem,8vh,5rem)}
+#cv{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.15) 0,rgba(0,0,0,.45) 42%,#000 64%);mask-image:linear-gradient(90deg,rgba(0,0,0,.15) 0,rgba(0,0,0,.45) 42%,#000 64%)}
+@media(max-width:900px){.hm{align-self:start;padding:0}.hm .tag{font-size:clamp(2rem,10vw,3.6rem)}#cv{opacity:1;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.14) 0,rgba(0,0,0,.14) 34%,#000 52%,#000 60%,rgba(0,0,0,.2) 78%);mask-image:linear-gradient(180deg,rgba(0,0,0,.14) 0,rgba(0,0,0,.14) 34%,#000 52%,#000 60%,rgba(0,0,0,.2) 78%)}}
+.stat i{animation:none}
+.hm h1{font:800 clamp(2.7rem,9.2vw,8.8rem) Montserrat;text-transform:uppercase;letter-spacing:-.05em;line-height:.88;margin:0;color:var(--t1)}
+.hm .ln{display:block}.hm .ln.in{padding-left:clamp(1.6rem,10vw,10.5rem)}
+.hm .tag{font:600 clamp(1.05rem,1.9vw,1.6rem)/1.35 Montserrat;letter-spacing:-.01em;margin:1.7rem 0 0 clamp(1.6rem,10vw,10.5rem);max-width:30rem}
+.hm .tag::before{content:"";display:inline-block;width:2.6rem;height:1px;background:var(--amb);vertical-align:middle;margin-right:.9rem}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+#cv{animation:fade 3s ease-out both}
+.stat{animation:rise 1s cubic-bezier(.2,.7,.2,1) .2s both}
+.hm .ln{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) .4s both}.hm .ln.in{animation-delay:.58s}
+.hm .tag{animation:rise 1s cubic-bezier(.2,.7,.2,1) .95s both}
+.hl{animation:rise 1s cubic-bezier(.2,.7,.2,1) 1.2s both}.hr{animation:rise 1s cubic-bezier(.2,.7,.2,1) 1.4s both}
+@media(max-width:900px){.hm h1{font-size:clamp(2.4rem,13.4vw,4.6rem)}.hm .ln.in{padding-left:1.6rem}.hm .tag{margin-left:1.6rem;font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){#cv,.stat,.hm .ln,.hm .tag,.hl,.hr{animation:none}}
+.cert{display:grid;grid-template-columns:15rem 1fr;gap:.6rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+@media(max-width:700px){.cert{grid-template-columns:1fr}}
+.cert h3{font-size:1.2rem}.cert.lead h3{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.02em}
+.cert p{margin:.4rem 0 0}.cert details{margin-top:1rem}.cert summary{cursor:pointer;color:var(--amb);font:600 .78rem 'JetBrains Mono'}
+.cert ol{margin:.8rem 0 0;padding-left:1.3rem;columns:2;column-gap:2rem;font-size:.92rem}@media(max-width:700px){.cert ol{columns:1}}
+.cert .view{background:none;border:0;border-bottom:1px solid var(--amb);color:var(--amb);font:.78rem 'JetBrains Mono';padding:0;margin-top:.8rem;cursor:pointer}
+dialog{background:var(--card);border:1px solid var(--line2);color:var(--t1);max-width:min(92vw,60rem);padding:1rem}dialog::backdrop{background:rgba(0,0,0,.8)}dialog img{max-width:100%;display:block}
+.cvb{color:var(--amb);border-color:var(--amb)}.cvb:hover{background:var(--amb-d);border-color:var(--amb-d);color:#fff}
+#cvd{width:min(92vw,40rem);max-width:none;padding:clamp(1.2rem,4vw,2rem);margin:auto;border:1px solid var(--line2);background:var(--card)}
+#cvd[open]{animation:cvin .35s cubic-bezier(.2,.7,.2,1)}#cvd[open]::backdrop{animation:fade .35s ease-out}
+@keyframes cvin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cvh{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}.cvh h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-top:.3rem}
+.cvx{background:none;border:1px solid var(--line2);color:var(--t1);width:2.6rem;height:2.6rem;font-size:1.5rem;line-height:1;cursor:pointer;flex:none}.cvx:hover{border-color:var(--amb);color:var(--amb)}
+.cvs{margin:.8rem 0 1.4rem}.cvl{list-style:none;margin:0;padding:0}
+.cvo{display:grid;gap:1rem;padding:1.3rem 0 1.3rem 1rem;border-top:1px solid var(--line);border-left:2px solid transparent;transition:border-color .25s,background .25s}
+.cvo:hover,.cvo:focus-within{border-left-color:var(--amb);background:rgba(229,67,79,.05)}
+.cvo h3{font-size:1.25rem}.cvo p{margin:.3rem 0 0;font-size:.92rem}.cvo p.m{font-size:.74rem}
+.cva{display:flex;gap:.6rem;flex-wrap:wrap}.cva .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1rem;font-size:.85rem}
+@media(prefers-reduced-motion:reduce){#cvd[open],#cvd[open]::backdrop{animation:none}.cvo{transition:none}}
+/* ===== chapters (below the hero) ===== */
+main>section:not(#top){position:relative;padding:clamp(5rem,11vw,9rem) 0;border-top:1px solid var(--line);overflow:clip}
+#pg{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--amb);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.chap{display:flex;align-items:center;gap:1rem;margin-bottom:clamp(2rem,5vw,3.4rem);font:500 .74rem 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+.chap b{color:var(--amb);font-weight:500}.chap i{flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+.ghost{position:absolute;right:clamp(.5rem,3vw,3rem);top:clamp(1rem,4vw,3rem);font:800 clamp(9rem,24vw,22rem)/.8 Montserrat,sans-serif;letter-spacing:-.07em;color:rgba(242,244,244,.035);pointer-events:none;user-select:none}
+.disp{font:800 clamp(2.5rem,7vw,6rem)/1 Montserrat,sans-serif;letter-spacing:-.045em;color:var(--t1);margin:0}
+.out{color:var(--amb)}
+.lede{max-width:34rem;color:var(--t2);margin:1.4rem 0 0}
+.tg{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.2rem 0 0;padding:0;list-style:none}.tg li{border:1px solid var(--line2);color:var(--t2);padding:.12rem .6rem;font:.74rem 'JetBrains Mono',monospace}
+.arrow{display:inline-block;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.sch{color:var(--t3);margin:.9rem 0 0;font:.72rem 'JetBrains Mono',monospace}
+/* reveal: whole blocks only, never every paragraph */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+/* 02 work */
+#work{background:radial-gradient(60rem 30rem at 88% -4%,rgba(200,16,46,.11),transparent 70%)}
+.wh{display:grid;grid-template-columns:1fr minmax(0,24rem);gap:2rem;align-items:end;margin-bottom:clamp(3rem,7vw,5.5rem)}
+.wh p{margin:0;color:var(--t2)}@media(max-width:800px){.wh{grid-template-columns:1fr}}
+.stage{position:relative;border:1px solid var(--line);background:linear-gradient(160deg,#131515,#0D0E0E 60%);overflow:hidden;isolation:isolate}
+.stage::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(26rem 20rem at var(--mx,70%) var(--my,10%),rgba(229,67,79,.13),transparent 70%);transition:opacity .4s}
+.f1{display:block}.f1 .tp{display:grid;grid-template-columns:5fr 7fr;gap:clamp(1.5rem,4vw,3.5rem);padding:clamp(1.4rem,4vw,3.4rem)}
+.pn{font:500 .74rem 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--amb);margin:0 0 1.2rem}
+.pt{font:800 clamp(2.4rem,5.2vw,4.6rem)/.95 Montserrat,sans-serif;letter-spacing:-.045em;color:var(--t1);margin:0}
+.ps{font:.78rem 'JetBrains Mono',monospace;color:var(--t3);margin:.7rem 0 0}
+.chip{display:inline-block;border:1px solid var(--amb);color:var(--amb);padding:.1rem .6rem;margin:1rem .4rem 0 0;font:.74rem 'JetBrains Mono',monospace}
+.chip.live{background:var(--amb-d);border-color:var(--amb-d);color:#fff}
+.po{color:var(--t2);margin:1.2rem 0 0}
+.vz{background:#0A0B0B;border:1px solid var(--line);align-self:center}
+.vz svg{display:block;width:100%;height:auto}
+.scan{animation:scan 7s linear infinite}@keyframes scan{0%{transform:translateY(-8px);opacity:0}8%{opacity:.9}92%{opacity:.9}100%{transform:translateY(300px);opacity:0}}
+.pulse{animation:pul 2.6s ease-in-out infinite}@keyframes pul{50%{opacity:.35}}
+.det{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,3vw,2.4rem);border-top:1px solid var(--line);padding:clamp(1.4rem,3vw,2.4rem) clamp(1.4rem,4vw,3.4rem)}
+.det h4,.fx h4{margin:0 0 .7rem;font:500 .72rem 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+.det ul{margin:0;padding:0;list-style:none;display:grid;gap:.6rem;font-size:.93rem}.det li{padding-left:1.1rem;position:relative}.det li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--amb)}
+.det p{margin:0;font-size:.93rem}
+.pf{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font:.74rem 'JetBrains Mono',monospace}.pf span{border:1px solid var(--line2);color:var(--t1);padding:.3rem .55rem}.pf b{color:var(--amb);font-weight:400}
+@media(max-width:900px){.f1 .tp{grid-template-columns:1fr}.det{grid-template-columns:1fr}}
+/* UniAssist: asymmetric, phone off-axis */
+.f2{display:grid;grid-template-columns:5fr 6fr;gap:clamp(2rem,6vw,6rem);margin-top:clamp(4rem,9vw,8rem);align-items:center}
+.f2 .pic{position:relative;display:grid;place-items:center;padding:2rem 0}
+.f2 .pic::before{content:"02";position:absolute;left:0;top:-1.5rem;font:800 clamp(5rem,10vw,9rem)/.8 Montserrat,sans-serif;letter-spacing:-.07em;color:rgba(242,244,244,.04)}
+.ph{position:relative;width:min(15.5rem,72%);aspect-ratio:9/15.5;border:1px solid var(--line2);border-radius:2rem;background:linear-gradient(170deg,#161818,#0C0D0D);padding:1rem .8rem;transform:rotate(-4deg);transition:transform .7s cubic-bezier(.2,.7,.2,1);box-shadow:0 2.5rem 5rem -2rem rgba(200,16,46,.35)}
+.f2:hover .ph{transform:rotate(0)}
+.ph .nt{width:30%;height:.35rem;background:var(--line2);border-radius:9px;margin:0 auto .9rem}
+.ph .ti{font:700 .8rem Montserrat,sans-serif;color:var(--t1);margin:0 .2rem .6rem;display:flex;justify-content:space-between}.ph .ti i{width:.5rem;height:.5rem;border-radius:50%;background:var(--amb);align-self:center}
+.rl{display:flex;gap:.25rem;flex-wrap:wrap;margin:0 .1rem .7rem}.rl span{font:.52rem 'JetBrains Mono',monospace;border:1px solid var(--line2);color:var(--t2);padding:.05rem .35rem;border-radius:9px}.rl span:first-child{background:var(--amb-d);border-color:var(--amb-d);color:#fff}
+.pc{border:1px solid var(--line);background:#111313;border-radius:.7rem;padding:.55rem .6rem;margin-bottom:.5rem}.pc small{display:block;font:.52rem 'JetBrains Mono',monospace;color:var(--t3);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.35rem}
+.sk1{height:.28rem;background:var(--line2);border-radius:9px;margin:.25rem 0}.sk1.s{width:60%}.sk1.a{background:var(--amb);width:35%}
+.bars{display:flex;gap:.25rem;align-items:flex-end;height:2.4rem}.bars i{flex:1;background:linear-gradient(0deg,var(--amb-d),rgba(229,67,79,.35));border-radius:2px 2px 0 0}
+.slots{display:flex;gap:.25rem}.slots i{flex:1;height:.9rem;border:1px solid var(--line2);border-radius:4px}.slots i:nth-child(2){background:rgba(229,67,79,.25);border-color:var(--amb)}
+.ft2 .po{max-width:32rem}.fx{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:2rem}.fx ul{margin:0;padding:0;list-style:none;display:grid;gap:.55rem;font-size:.93rem}.fx li{padding-left:1.1rem;position:relative}.fx li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--amb)}.fx p{margin:0;font-size:.93rem}
+@media(max-width:860px){.f2{grid-template-columns:1fr}.fx{grid-template-columns:1fr}.f2 .pic{order:-1}}
+/* duo: two live platforms in browser frames */
+.f3{margin-top:clamp(4rem,9vw,8rem)}
+.dh{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,3.5rem);align-items:start}.duo>article:nth-child(2){margin-top:clamp(0rem,6vw,5rem)}
+.bw{border:1px solid var(--line2);background:#0A0B0B;transition:transform .6s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.duo article:hover .bw{transform:translateY(-6px);border-color:var(--amb)}
+.bb{display:flex;align-items:center;gap:.4rem;padding:.55rem .7rem;border-bottom:1px solid var(--line);background:#101212}.bb i{width:.5rem;height:.5rem;border-radius:50%;background:var(--line2)}.bb span{margin-left:.6rem;flex:1;font:.7rem 'JetBrains Mono',monospace;color:var(--t3);background:#0A0B0B;border:1px solid var(--line);padding:.1rem .6rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bd{aspect-ratio:16/10;padding:1rem;display:grid}
+.w1{grid-template-columns:.8fr 2fr;gap:.8rem}.w1 .sd{border-right:1px solid var(--line);padding-right:.6rem}.w1 .ch{display:flex;flex-direction:column;justify-content:flex-end;gap:.5rem}
+.bub{height:1.5rem;border-radius:.5rem;background:var(--line);width:62%}.bub.me{margin-left:auto;background:rgba(229,67,79,.28);width:44%}.inp{height:1.6rem;border:1px solid var(--line2);border-radius:.4rem}
+.w2{place-items:center}.lg{width:min(13rem,70%);border:1px solid var(--line2);border-radius:.6rem;padding:1rem;display:grid;gap:.5rem;background:#101212}.drop{width:1.1rem;height:1.5rem;background:var(--amb-d);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;margin:0 auto .2rem}.bt{height:1.5rem;border-radius:.4rem;background:var(--amb-d)}
+.duo h3{font:800 clamp(1.6rem,3vw,2.4rem)/1 Montserrat,sans-serif;letter-spacing:-.035em;margin:1.4rem 0 0}
+.visit{display:inline-flex;gap:.5rem;align-items:center;margin-top:1.2rem;font:600 .8rem 'JetBrains Mono',monospace;color:var(--amb);text-decoration:none;border-bottom:1px solid var(--amb);padding-bottom:.15rem}.visit:hover .arrow{transform:translate(3px,-3px)}
+@media(max-width:800px){.duo{grid-template-columns:1fr}.duo>article:nth-child(2){margin-top:2rem}}
+/* Zaiqa: horizontal flow strip */
+.f4{margin-top:clamp(4rem,9vw,8rem);padding:clamp(1.6rem,4vw,3.4rem)}
+.f4 .top{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(2rem,5vw,3.5rem);counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:.55rem;height:1px;background:linear-gradient(90deg,var(--amb),var(--line2))}
+.steps div{position:relative;padding:2rem 1rem 0 0}.steps div::before{content:"";position:absolute;left:0;top:.2rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--bg);border:1px solid var(--amb)}
+.steps b{display:block;font:700 1.15rem Montserrat,sans-serif;color:var(--t1);letter-spacing:-.02em}.steps span{display:block;margin-top:.35rem;font-size:.9rem;color:var(--t2)}
+@media(max-width:800px){.f4 .top{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr;row-gap:1.5rem}.steps::before{display:none}}
+/* index of more work */
+.mw{margin-top:clamp(4rem,9vw,8rem)}.mw ol{list-style:none;margin:0;padding:0}
+.mr{display:grid;grid-template-columns:3rem 1.1fr 1.6fr 15rem;gap:1rem 2rem;align-items:baseline;padding:1.5rem 0;border-top:1px solid var(--line);transition:padding .35s cubic-bezier(.2,.7,.2,1),background .35s}
+.mr:last-child{border-bottom:1px solid var(--line)}
+.mr .n{font:.74rem 'JetBrains Mono',monospace;color:var(--t3)}.mr h3{font:700 clamp(1.2rem,2.4vw,1.8rem) Montserrat,sans-serif;letter-spacing:-.03em;transition:color .3s}.mr p{margin:0;font-size:.93rem}.mr .tg{margin:0;justify-content:flex-end}
+.mr:hover{padding-left:1rem;background:linear-gradient(90deg,rgba(229,67,79,.07),transparent 60%)}.mr:hover h3{color:var(--amb)}
+@media(max-width:860px){.mr{grid-template-columns:2rem 1fr;gap:.4rem 1rem}.mr p,.mr .tg{grid-column:2}.mr .tg{justify-content:flex-start}}
+/* 03 about */
+#about{background:linear-gradient(180deg,#0B0C0C,#101212)}
+.ab h2{font:800 clamp(2.6rem,7vw,6.6rem)/1 Montserrat,sans-serif;letter-spacing:-.05em;margin:0;color:var(--t1)}
+.ab h2 span{display:block}.ab h2 .in2{padding-left:clamp(1rem,9vw,8rem)}
+.abg{display:grid;grid-template-columns:3fr 6fr;gap:clamp(2rem,6vw,6rem);margin-top:clamp(3rem,7vw,5.5rem);align-items:start}
+.col dl{margin:0;display:grid;gap:1.1rem;border-top:1px solid var(--line2);padding-top:1.2rem}.col dt{font:.7rem 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}.col dd{margin:.2rem 0 0;color:var(--t1);font:600 1.02rem Montserrat,sans-serif;letter-spacing:-.01em}
+.bod p{font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.6;color:var(--t2);margin:0 0 1.4rem;max-width:40rem}.bod p:first-child{color:var(--t1)}
+.span{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;margin-top:clamp(3.5rem,8vw,6rem);padding-top:2rem;border-top:1px solid var(--line);font:700 clamp(1.4rem,3.6vw,3rem) Montserrat,sans-serif;letter-spacing:-.035em;color:var(--t1)}
+.span em{font-style:normal;color:var(--amb)}.span span{transition:color .3s}.span span:hover{color:var(--amb)}
+@media(max-width:800px){.abg{grid-template-columns:1fr}}
+/* 04 experience */
+.xp{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(2rem,6vw,6rem)}
+.xp aside{position:sticky;top:104px;align-self:start}
+.tl{position:relative;padding-left:2.4rem;--p:0}
+.tl::before,.tl::after{content:"";position:absolute;left:5px;top:.7rem;bottom:2rem;width:1px}
+.tl::before{background:var(--line2)}.tl::after{background:var(--amb);transform-origin:0 0;transform:scaleY(var(--p));box-shadow:0 0 12px rgba(229,67,79,.6)}
+.en{position:relative;padding-bottom:clamp(3rem,6vw,4.5rem)}
+.en::before{content:"";position:absolute;left:-2.4rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1px solid var(--line2);transition:all .6s}
+.en.in::before{border-color:var(--amb);background:var(--amb);box-shadow:0 0 0 5px rgba(229,67,79,.16)}
+.yr{font:800 clamp(2.4rem,6vw,5rem)/.9 Montserrat,sans-serif;letter-spacing:-.05em;color:#2c3030}.en.cur .yr{color:var(--amb)}
+.mo{display:block;font:500 .74rem 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);margin:.9rem 0 .5rem}
+.en h3{font:800 clamp(1.5rem,3.2vw,2.5rem)/1.05 Montserrat,sans-serif;letter-spacing:-.035em}.en.sm h3{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.en .rl2{font:.78rem 'JetBrains Mono',monospace;color:var(--t3);margin:.5rem 0 0}.en p.d{margin:1rem 0 0;max-width:36rem}
+.sub{margin:clamp(2rem,5vw,3rem) 0 1.4rem -2.4rem;padding-left:2.4rem;font:500 .74rem 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+.tr{display:grid;grid-template-columns:1fr auto;gap:.3rem 1.5rem;padding:1.1rem 0;border-top:1px solid var(--line)}.tr h3{font:700 1.15rem Montserrat,sans-serif;letter-spacing:-.02em}.tr p{margin:0;font-size:.92rem;grid-column:1}.tr .m{grid-row:1;grid-column:2;color:var(--t3)}
+.edu{margin-top:1.2rem;padding:1.4rem 0 0;border-top:1px solid var(--line2)}
+@media(max-width:860px){.xp{grid-template-columns:1fr}.xp aside{position:static}}
+/* certificate plate (shared) */
+.plate{position:relative;aspect-ratio:16/10;border:1px solid var(--line2);background:linear-gradient(150deg,#161818,#0D0E0E);display:grid;place-items:center;text-align:center;padding:1rem;overflow:hidden}
+.plate::before{content:"";position:absolute;inset:.55rem;border:1px solid var(--line)}
+.plate::after{content:"";position:absolute;inset:0;background:radial-gradient(18rem 10rem at 50% 120%,rgba(200,16,46,.22),transparent 70%)}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.plate .ph2{position:relative;z-index:2;font:.7rem 'JetBrains Mono',monospace;color:var(--t3);letter-spacing:.1em;text-transform:uppercase}
+.plate button.vw{position:absolute;z-index:3;right:.9rem;bottom:.9rem;background:rgba(11,12,12,.85);border:1px solid var(--amb);color:var(--amb);font:.72rem 'JetBrains Mono',monospace;padding:.3rem .6rem;cursor:pointer}
+.cx{margin-top:1.6rem;max-width:26rem}
+/* 05 skills */
+#skills::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000,transparent);mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000,transparent);pointer-events:none}
+#skills .w{position:relative}
+.sh{display:grid;grid-template-columns:1fr minmax(0,24rem);gap:2rem;align-items:end;margin-bottom:clamp(2.5rem,6vw,4.5rem)}.sh p{margin:0}@media(max-width:800px){.sh{grid-template-columns:1fr}}
+.leg{display:flex;gap:1.4rem;margin:0 0 1.4rem;font:.72rem 'JetBrains Mono',monospace;color:var(--t3)}.leg b{color:var(--t1);font-weight:500}
+.stack{border-top:1px solid var(--line2)}
+.ly{display:grid;grid-template-columns:minmax(0,3.4fr) minmax(0,8.6fr);gap:1rem 3rem;padding:clamp(1.4rem,3vw,2.2rem) 0;border-bottom:1px solid var(--line);position:relative;transition:opacity .35s,background .35s}
+.ly::before{content:"";position:absolute;left:0;top:0;height:1px;width:0;background:var(--amb);transition:width .6s cubic-bezier(.2,.7,.2,1)}.ly:hover::before{width:100%}
+.stack:hover .ly{opacity:.42}.stack .ly:hover{opacity:1;background:linear-gradient(90deg,rgba(229,67,79,.06),transparent 70%)}
+.ly .lb small{display:block;font:.72rem 'JetBrains Mono',monospace;color:var(--amb);letter-spacing:.12em}.ly .lb h3{font:800 clamp(1.3rem,2.4vw,1.9rem) Montserrat,sans-serif;letter-spacing:-.03em;margin:.4rem 0 .3rem}.ly .lb p{margin:0;font-size:.88rem;color:var(--t3)}
+.ly ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.1rem 1.6rem;align-items:baseline}
+.ly li{font:600 clamp(1.15rem,2vw,1.65rem) Montserrat,sans-serif;letter-spacing:-.025em;color:var(--t3);line-height:1.5}.ly li.u{color:var(--t1)}
+@media(max-width:800px){.ly{grid-template-columns:1fr}}
+/* 06 certifications */
+#certifications{background:radial-gradient(50rem 26rem at 5% 0,rgba(200,16,46,.11),transparent 70%),#0D0E0E}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1rem,2.4vw,2rem);align-items:start}
+.cp{display:block}.cp .plate{transition:transform .6s cubic-bezier(.2,.7,.2,1),border-color .3s}.cp:hover .plate{transform:translateY(-6px) rotate(-.6deg);border-color:var(--amb)}
+.cp .is{font:500 .74rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--amb);margin:1.1rem 0 .3rem}.cp h3{font:700 clamp(1.15rem,2vw,1.6rem)/1.15 Montserrat,sans-serif;letter-spacing:-.025em}
+.cp.a{grid-column:1/8}.cp.a h3{font-size:clamp(1.6rem,3.4vw,2.8rem);letter-spacing:-.04em}.cp.a .plate{aspect-ratio:16/9}
+.cp.b{grid-column:8/13;margin-top:clamp(2rem,7vw,6rem)}.cp.c{grid-column:2/7}.cp.d{grid-column:7/12;margin-top:clamp(1.5rem,5vw,4rem)}
+@media(max-width:800px){.gal{grid-template-columns:1fr}.cp.a,.cp.b,.cp.c,.cp.d{grid-column:1;margin-top:0}}
+/* 07 beyond */
+#beyond{background:radial-gradient(rgba(242,244,244,.07) 1px,transparent 1px) 0 0/24px 24px,#0A0B0B}
+.bg2{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,7vw,7rem);align-items:start}
+.bg2 .disp{font-size:clamp(2.4rem,6vw,5.2rem)}
+.bg2 .blk{margin-top:2.4rem;max-width:34rem}.bg2 .blk h3{font:700 1.3rem Montserrat,sans-serif;letter-spacing:-.025em}.bg2 .blk p{margin:.5rem 0 0}
+.nb{border:1px solid var(--line2);background:rgba(13,14,14,.85)}.nb .nhx{display:flex;justify-content:space-between;padding:.8rem 1rem;border-bottom:1px solid var(--line2);font:.72rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
+.lr{display:grid;grid-template-columns:2.4rem 1fr;gap:.2rem 1rem;padding:1rem;border-bottom:1px solid var(--line);transition:background .3s,padding .3s}.lr:last-child{border-bottom:0}
+.lr .k{font:.72rem 'JetBrains Mono',monospace;color:var(--amb);grid-row:1/3}.lr b{color:var(--t1);font:700 1rem Montserrat,sans-serif;letter-spacing:-.01em}.lr span{font-size:.9rem;color:var(--t2)}
+.lr:hover{background:rgba(229,67,79,.07);padding-left:1.4rem}
+@media(max-width:860px){.bg2{grid-template-columns:1fr}}
+/* 08 contact */
+#contact{background:radial-gradient(70rem 26rem at 50% 118%,rgba(200,16,46,.34),transparent 72%),#0B0C0C;padding-bottom:clamp(4rem,8vw,6rem)}
+.cl .disp{font-size:clamp(3rem,10vw,9rem);line-height:1;letter-spacing:-.055em}.cl .disp span{display:block}.cl .in2{padding-left:clamp(1rem,12vw,12rem)}
+.em{display:inline-flex;align-items:center;gap:1rem;margin-top:clamp(2.4rem,6vw,4rem);font:700 clamp(1.15rem,3.2vw,2.7rem) Montserrat,sans-serif;letter-spacing:-.03em;color:var(--t1);text-decoration:none;position:relative;padding-bottom:.4rem;word-break:break-all}
+.em::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--amb);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.em:hover::after{transform:scaleX(.35)}.em:hover .arrow{transform:translate(4px,-4px)}.em .arrow{color:var(--amb)}
+.cr{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.cf{display:grid;grid-template-columns:4fr 6fr;gap:clamp(2rem,6vw,6rem);margin-top:clamp(3.5rem,8vw,6rem);padding-top:clamp(2rem,4vw,3rem);border-top:1px solid var(--line2)}
+.cf .note{margin:0;max-width:20rem;color:var(--t2)}
+#f input,#f textarea{background:transparent;border:0;border-bottom:1px solid var(--line2);padding:.7rem 0;font-size:1.05rem}#f input:focus,#f textarea:focus{border-color:var(--amb)}
+#f label{font:.72rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}#f input,#f textarea{letter-spacing:0;text-transform:none;font-family:'DM Sans',sans-serif}
+@media(max-width:800px){.cf{grid-template-columns:1fr}}
+footer .w{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}footer a{text-decoration:none;color:var(--t2)}footer a:hover{color:var(--amb)}
+@media(max-width:1100px){nav{gap:1.1rem}nav a{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.scan,.pulse{animation:none}.ph{transform:none}.tl::after{transition:none}}
+
+/* real screenshots */
+.ph{display:block;padding:.55rem;cursor:zoom-in;color:inherit;font:inherit;text-align:left}
+.ph img{display:block;width:100%;height:auto;border-radius:1.5rem;background:#08101c}
+.shot{display:block;padding:0;aspect-ratio:16/9;overflow:hidden;cursor:zoom-in;background:#0A0B0B}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.duo article:hover .shot img{transform:scale(1.03)}
+.cx{max-width:34rem}.plate{cursor:zoom-in}
+#lb{max-width:min(94vw,1100px);width:auto;background:var(--card,#121414);border:1px solid var(--line2);padding:1rem;color:var(--t1)}
+#lb img{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;margin:0 auto;object-fit:contain}
+#lb::backdrop{background:rgba(0,0,0,.82)}
+.ph{aspect-ratio:auto;width:min(17rem,74%)}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top" aria-label="Alishba Aziz, home">AA / Alishba Aziz</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#top">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#beyond">Beyond</a><a href="#contact">Contact</a></nav></div><i id="pg" aria-hidden="true"></i></header>
+
+<main>
+<section id="top"><canvas id="cv" aria-hidden="true"></canvas>
+<div class="hz">
+<div class="stat m"><i></i>3rd-year Software Engineering student · Pakistan</div>
+<div class="hm"><h1><span class="ln">Alishba</span><span class="ln in">Aziz</span></h1><p class="tag">I build AI systems that see.</p></div>
+<div class="hl"><p>Building end-to-end intelligent systems: computer vision, full-stack applications and AI-powered tools.</p><div class="cta"><a class="btn p" href="#work">Explore my work</a><a class="btn" href="#contact">Let’s connect</a><button class="btn cvb" id="cvb" type="button" aria-haspopup="dialog">View CV</button></div></div>
+<div class="hr"><p class="roles">AI ENGINEER<br>COMPUTER VISION DEVELOPER<br>FULL-STACK SOFTWARE ENGINEER</p><p class="m t3">BS Software Engineering, University of Sindh<br>Batch 2K24 · 3rd year</p></div>
+</div></section>
+
+<section id="work"><div class="w">
+<div class="chap rv"><b>02</b><span>Proof of work</span><i></i></div>
+<div class="wh rv"><h2 class="disp">Selected<br><span class="out">work</span></h2><p>Seven projects, from real-time computer vision to deployed web platforms. Each is labelled by category. Real screenshots are marked as such; a schematic says so.</p></div>
+
+<article class="stage f1 rv"><div class="tp">
+<div><p class="pn">01 — FEATURED</p><h3 class="pt">VirtualEye</h3><p class="ps">AI Smart CCTV surveillance system</p><span class="chip">Computer vision, deep learning &amp; full-stack system</span>
+<p class="po">A real-time intelligent surveillance platform for multi-camera video monitoring, automated facial recognition, weapon detection and instant alerting.</p>
+<ul class="tg"><li>Python</li><li>FastAPI</li><li>OpenCV</li><li>YOLOv8</li><li>InsightFace</li><li>React</li><li>PostgreSQL + pgvector</li><li>Redis</li><li>Docker</li></ul></div>
+<div><div class="vz"><svg viewBox="0 0 640 400" role="img" aria-label="Schematic of the VirtualEye system: four camera tiles with detections feeding a pipeline of YOLOv8, InsightFace, pgvector, Redis and WhatsApp alerts" font-family="JetBrains Mono, monospace" font-size="9">
+<defs><pattern id="gp" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1d2020" stroke-width="1"/></pattern><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#E5434F" stop-opacity="0"/><stop offset=".5" stop-color="#E5434F"/><stop offset="1" stop-color="#E5434F" stop-opacity="0"/></linearGradient></defs>
+<g stroke="#262929"><rect x="14" y="14" width="300" height="150" fill="#0E1010"/><rect x="326" y="14" width="300" height="150" fill="#0E1010"/><rect x="14" y="176" width="300" height="150" fill="#0E1010"/><rect x="326" y="176" width="300" height="150" fill="#0E1010"/></g>
+<rect x="14" y="14" width="612" height="312" fill="url(#gp)"/>
+<g fill="#1b1e1e"><circle cx="146" cy="82" r="15"/><rect x="128" y="100" width="36" height="52" rx="10"/><circle cx="455" cy="92" r="14"/><rect x="438" y="108" width="34" height="50" rx="10"/><circle cx="134" cy="252" r="15"/><rect x="116" y="270" width="36" height="52" rx="10"/></g>
+<g fill="none" stroke-width="1.2"><rect x="120" y="60" width="52" height="46" stroke="#E5434F" stroke-dasharray="4 3"/><rect x="430" y="70" width="50" height="44" stroke="#A3A7A7" stroke-dasharray="4 3"/><rect class="pulse" x="100" y="238" width="78" height="46" stroke="#E5434F" stroke-width="2"/></g>
+<g><rect x="120" y="46" width="88" height="13" fill="#E5434F" opacity=".9"/><text x="125" y="56" fill="#0B0C0C">face · known</text><rect x="430" y="56" width="100" height="13" fill="#A3A7A7"/><text x="435" y="66" fill="#0B0C0C">face · unknown</text><rect x="100" y="225" width="58" height="13" fill="#C8102E"/><text x="105" y="235" fill="#fff">weapon</text></g>
+<g fill="#767A7A"><text x="24" y="30">CAM 01</text><text x="336" y="30">CAM 02</text><text x="24" y="192">CAM 03</text><text x="336" y="192">CAM 04</text><text x="440" y="262" fill="#4a4e4e">no detections</text></g>
+<rect class="scan" x="14" y="14" width="612" height="2" fill="url(#sg)"/>
+<g stroke="#383C3C" fill="none"><path d="M120 340V334M330 340V334M520 340V334"/></g>
+<g><rect x="14" y="346" width="96" height="38" fill="#111313" stroke="#383C3C"/><text x="62" y="369" fill="#F2F4F4" text-anchor="middle">YOLOv8</text><rect x="132" y="346" width="104" height="38" fill="#111313" stroke="#383C3C"/><text x="184" y="369" fill="#F2F4F4" text-anchor="middle">InsightFace</text><rect x="258" y="346" width="92" height="38" fill="#111313" stroke="#E5434F"/><text x="304" y="369" fill="#E5434F" text-anchor="middle">pgvector</text><rect x="372" y="346" width="74" height="38" fill="#111313" stroke="#383C3C"/><text x="409" y="369" fill="#F2F4F4" text-anchor="middle">Redis</text><rect x="468" y="346" width="158" height="38" fill="#C8102E"/><text x="547" y="369" fill="#fff" text-anchor="middle">WhatsApp alert</text></g>
+<g stroke="#E5434F" fill="none"><path d="M110 365H132M236 365H258M350 365H372M446 365H468"/></g></svg></div>
+<p class="sch">Schematic of the system. Interface screenshots to come.</p></div></div>
+<div class="det"><div><h4>Features</h4><ul><li>Fine-tuned YOLOv8 (yolov8m.pt and custom weapon-detection weights) for threat detection on live streams.</li><li>InsightFace (buffalo_l) and OpenCV for face detection, known-face registration and centralised unknown-person deduplication.</li><li>A 48-hour clean-up of unverified unknown faces.</li><li>Real-time alerts with snapshots through the WhatsApp Cloud API.</li></ul></div>
+<div><h4>Stack &amp; data</h4><p>FastAPI backend, React and Vite frontend. PostgreSQL with pgvector stores facial embeddings for similarity search; Redis handles caching and event queuing. Docker and Docker Compose run the services.</p></div>
+<div><h4>Pipeline</h4><div class="pf"><span>Camera streams</span><b>›</b><span>YOLOv8</span><b>›</b><span>InsightFace</span><b>›</b><span>pgvector</span><b>›</b><span>WhatsApp</span></div></div></div>
+</article>
+
+<article class="f2 rv">
+<div class="pic"><button class="ph" type="button" data-zoom="images/uniassist-home.jpg" data-cap="UniAssist AI — student portal home: smart class updates and CGPA analytics" aria-label="Enlarge screenshot of the UniAssist AI student portal"><img src="images/uniassist-home.jpg" width="702" height="1529" loading="lazy" alt="UniAssist AI student portal: smart class updates and CGPA and academic progress chart"></button></div>
+<div class="ft2"><p class="pn">02</p><h3 class="pt">UniAssist AI</h3><p class="ps">Smart university &amp; academic workflow platform</p><span class="chip">Cross-platform mobile &amp; web AI application</span>
+<p class="po">A role-based academic assistant built for the Faculty of Engineering and Technology, University of Sindh, Jamshoro.</p>
+<div class="fx"><div><h4>Features</h4><p>Geo-fenced class alerts and real-time timetable announcements, semester result tracking with CGPA analytics, one-click PDF marksheets, and a faculty office-hour scheduler.</p></div><div><h4>Stack &amp; data</h4><p>Flutter and Dart for mobile, Next.js and React for the web portal, FastAPI REST APIs. Firebase for authentication, database and cloud messaging.</p></div></div>
+<ul class="tg"><li>Flutter</li><li>Dart</li><li>Next.js</li><li>React</li><li>FastAPI</li><li>Firebase</li></ul>
+<p class="sch">Screenshot: student portal home. Roles served: students, professors, HODs, chairmen, librarians and admins.</p></div>
+</article>
+
+<div class="f3 rv"><div class="dh"><p class="pn" style="margin:0">03 — 04 · LIVE PLATFORMS</p><p class="m t3" style="margin:0">Both deployed on Vercel</p></div>
+<div class="duo">
+<article><div class="bw"><div class="bb"><i></i><i></i><i></i><span>studyai-system.vercel.app</span></div><div class="bd shot" data-zoom="images/studyai-home.jpg" data-cap="StudyAI System — home: AI Chat, Summarize Notes, Generate MCQs and Study Planner"><img src="images/studyai-home.jpg" width="1500" height="854" loading="lazy" alt="StudyAI System home screen with AI Chat, Summarize Notes, Generate MCQs and Study Planner"></div></div>
+<h3>StudyAI System</h3><p class="ps">AI-powered academic &amp; study assistant</p><span class="chip live">Live</span><span class="chip">Full-stack AI web application</span>
+<p class="po">A deployed web platform for student learning, AI-assisted study workflows and academic productivity, with secure user authentication.</p>
+<ul class="tg"><li>Next.js</li><li>React</li><li>AI APIs</li><li>Vercel</li></ul><a class="visit" href="https://studyai-system.vercel.app/" target="_blank" rel="noopener">Visit studyai-system.vercel.app <span class="arrow">↗</span></a></article>
+<article><div class="bw"><div class="bb"><i></i><i></i><i></i><span>bytebrains.vercel.app/login</span></div><div class="bd shot" data-zoom="images/bloodbridge-home.jpg" data-cap="BloodBridge — landing page"><img src="images/bloodbridge-home.jpg" width="1500" height="854" loading="lazy" alt="BloodBridge landing page: Your one blood donation can save up to 3 lives"></div></div>
+<h3>BloodBridge</h3><p class="ps">ByteBrains · blood donation &amp; emergency matching</p><span class="chip live">Live</span><span class="chip">Full-stack web platform</span>
+<p class="po">A blood bank and donor–recipient connection portal built under the ByteBrains team banner. Authenticated access, donor availability tracking and urgent blood request management.</p>
+<ul class="tg"><li>React</li><li>Next.js</li><li>Python</li><li>Vercel</li></ul><a class="visit" href="https://bytebrains.vercel.app/login" target="_blank" rel="noopener">Visit bytebrains.vercel.app <span class="arrow">↗</span></a></article>
+</div><p class="sch" style="margin-top:1.6rem">Screenshots of both platforms. Click an image to enlarge.</p></div>
+
+<article class="stage f4 rv"><div class="top"><div><p class="pn">05</p><h3 class="pt">Zaiqa by Alishba</h3><p class="ps">Restaurant &amp; food ordering platform</p><span class="chip">Full-stack e-commerce web application</span></div>
+<div><p class="po" style="margin:0">A complete Pakistani restaurant web application. Next.js 16, React and Tailwind CSS, with Next.js API routes and JWT authentication. MongoDB with Mongoose.</p><ul class="tg"><li>Next.js 16</li><li>React</li><li>Tailwind CSS</li><li>JWT</li><li>MongoDB</li><li>Mongoose</li></ul></div></div>
+<div class="steps"><div><b>Browse menu</b><span>Menu browsing for customers.</span></div><div><b>Cart</b><span>Cart management.</span></div><div><b>COD checkout</b><span>Cash-on-Delivery checkout.</span></div><div><b>Admin panel</b><span>Control panel for orders and menu.</span></div></div></article>
+
+<div class="mw rv"><div class="dh"><p class="pn" style="margin:0">MORE WORK</p><p class="m t3" style="margin:0">Data, mobile, AI and team projects</p></div>
+<ol>
+<li class="mr"><span class="n">06</span><h3>Kaggle Data Analysis</h3><p>Exploratory analysis and statistical visualisation of the Marvel Wikia dataset: comparative bar charts of character and comic trends, plus CSV cleaning and preprocessing pipelines for missing values, normalisation and feature formatting.</p><ul class="tg"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li></ul></li>
+<li class="mr"><span class="n">07</span><h3>QR Identity Scanner</h3><p>A Flutter mobile scanner that syncs verified identities to a live Firebase dashboard.</p><ul class="tg"><li>Flutter</li><li>Firebase</li></ul></li>
+<li class="mr"><span class="n">08</span><h3>AI Pet Classifier</h3><p>Cat vs dog image prediction with a drag-and-drop interface.</p><ul class="tg"><li>Deep learning</li></ul></li>
+<li class="mr"><span class="n">09</span><h3>Student Job &amp; Internship Portal</h3><p>A team project for Software Project Management, with role-based job postings and application tracking.</p><ul class="tg"><li>Team project</li></ul></li>
+<li class="mr"><span class="n">10</span><h3>Smart Bookmark &amp; Content AI Digest</h3><p>AI-driven content summarisation and bookmarking, deployed on Vercel.</p><ul class="tg"><li>Vercel</li></ul></li>
+<li class="mr"><span class="n">11</span><h3>Smart Chowkidar AI</h3><p>A startup concept for automated neighbourhood and commercial security, developed for Pakistan’s National Idea Bank.</p><ul class="tg"><li>Concept</li></ul></li>
+</ol></div>
+</div></section>
+
+<section id="about"><span class="ghost" aria-hidden="true">03</span><div class="w ab">
+<div class="chap rv"><b>03</b><span>The person behind the work</span><i></i></div>
+<h2 class="rv"><span>Building</span><span class="in2">intelligent systems,</span><span class="out">end to end.</span></h2>
+<div class="abg"><div class="col rv"><dl><div><dt>Based in</dt><dd>Hyderabad, Sindh, Pakistan</dd></div><div><dt>Studying</dt><dd>BS Software Engineering, University of Sindh</dd></div><div><dt>Batch</dt><dd>2K24 · 3rd year</dd></div><div><dt>Focus</dt><dd>Computer vision, full-stack, applied AI</dd></div></dl></div>
+<div class="bod rv"><p>I’m a third-year BS Software Engineering student at the University of Sindh, Jamshoro (Batch 2K24), working toward a career as an AI engineer, computer vision developer and full-stack software engineer.</p><p>I build with Python, FastAPI, Next.js, React, Flutter, PostgreSQL (pgvector) and Docker, alongside computer vision models such as YOLOv8 and InsightFace.</p></div></div>
+<div class="span rv"><span>Real-time computer vision</span><em>/</em><span>Cross-platform apps</span><em>/</em><span>Deployed web platforms</span><em>/</em><span>Data analysis</span></div>
+</div></section>
+
+<section id="experience"><span class="ghost" aria-hidden="true">04</span><div class="w">
+<div class="chap rv"><b>04</b><span>Professional journey</span><i></i></div>
+<div class="xp"><aside class="rv"><h2 class="disp" style="font-size:clamp(2.2rem,4.4vw,3.9rem)">Experience</h2><p class="lede">Internships on the timeline, training and programmes listed separately. Internship certificates stay with the internship they belong to.</p></aside>
+<div class="tl">
+<div class="en cur rv"><div class="yr">2026</div><span class="mo">June — August · 90 days</span><h3>Progmatec &amp; Virtually Unlimited</h3><p class="rl2">Full Stack Software Development Internship · Computer Vision</p>
+<p class="d">A 90-day full stack software development internship program in Computer Vision, conducted from 1 June to 31 August 2026. Awarded a Certificate of Internship on 5 September 2026.</p>
+<ul class="tg"><li>Computer vision</li><li>Full stack</li></ul>
+<div class="cx"><div class="plate" data-img="images/progmatec-internship-certificate.jpg" data-cap="Certificate of Internship — Progmatec &amp; Virtually Unlimited" style="aspect-ratio:1600/1131"><span class="ph2">Certificate image to be added</span></div><p class="sch">Certificate of Internship · issued 5 Sep 2026</p></div></div>
+<div class="en sm rv"><div class="yr">2025</div><span class="mo">August</span><h3>CodeAlpha</h3><p class="rl2">Python Programming Internship</p><p class="d">Completed a Python programming internship program.</p><ul class="tg"><li>Python</li></ul></div>
+<div class="sub">Training &amp; programmes</div>
+<div class="tr rv"><h3>Saylani Mass IT Training (SMIT)</h3><span class="m">Training</span><p>AI &amp; Data Science Program. This was training, not employment.</p></div>
+<div class="tr rv"><h3>NCEAC – HEC Cohort</h3><span class="m">Training</span><p>Generative &amp; Agentic AI Training Program. This was training, not employment.</p></div>
+<div class="tr rv"><h3>SoftGrowTech</h3><span class="m">Training</span><p>Software &amp; AI Training / Internship Program.</p></div>
+<div class="sub">Origin</div>
+<div class="edu rv"><h3 style="font-size:1.5rem">University of Sindh, Jamshoro</h3><p class="rl2">BS Software Engineering · Batch 2K24 · CGPA 3.24</p><p class="d">Faculty of Engineering and Technology, currently in the third year.</p><ul class="tg"><li>Parallel programming (C/C++, OpenMP)</li><li>Information security &amp; network hardening</li><li>Software project management</li></ul></div>
+</div></div></div></section>
+
+<section id="skills"><div class="w">
+<div class="chap rv"><b>05</b><span>Technical capabilities</span><i></i></div>
+<div class="sh rv"><h2 class="disp">How the<br><span class="out">pieces fit</span></h2><p>Read top to bottom, as a system: what people touch, what serves it, what makes it intelligent, where data lives, and what everything stands on.</p></div>
+<div class="leg rv"><span><b>Bright</b> · used in the projects above</span><span>Dim · studied, or used in labs and coursework</span></div>
+<div class="stack rv">
+<div class="ly"><div class="lb"><small>L1</small><h3>Interface</h3><p>What people touch</p></div><ul><li class="u">React</li><li class="u">Next.js</li><li class="u">Flutter</li><li class="u">Tailwind CSS</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li></ul></div>
+<div class="ly"><div class="lb"><small>L2</small><h3>Services</h3><p>What serves it</p></div><ul><li class="u">FastAPI</li><li class="u">REST APIs</li><li class="u">JWT auth</li><li class="u">WhatsApp Cloud API</li><li>Node.js</li></ul></div>
+<div class="ly"><div class="lb"><small>L3</small><h3>Intelligence</h3><p>AI &amp; computer vision</p></div><ul><li class="u">YOLOv8</li><li class="u">InsightFace</li><li class="u">OpenCV</li><li>Generative &amp; agentic AI</li><li>Prompt engineering</li><li>Supervised ML</li></ul></div>
+<div class="ly"><div class="lb"><small>L4</small><h3>Data</h3><p>Where it lives, and how it’s read</p></div><ul><li class="u">PostgreSQL + pgvector</li><li class="u">MongoDB</li><li class="u">Mongoose</li><li class="u">Firebase</li><li class="u">Redis</li><li class="u">Pandas</li><li class="u">NumPy</li><li class="u">Matplotlib</li><li class="u">Seaborn</li><li>SQL</li><li>Data cleaning &amp; EDA</li></ul></div>
+<div class="ly"><div class="lb"><small>L5</small><h3>Foundation</h3><p>Languages, delivery, security</p></div><ul><li class="u">Python</li><li class="u">Dart</li><li class="u">Docker</li><li class="u">Docker Compose</li><li class="u">Vercel</li><li class="u">Git &amp; GitHub</li><li>C/C++</li><li>OpenSSL</li><li>Cisco Packet Tracer</li><li>Sysmon</li></ul></div>
+</div></div></section>
+
+<section id="certifications"><span class="ghost" aria-hidden="true">06</span><div class="w">
+<div class="chap rv"><b>06</b><span>Continued learning</span><i></i></div>
+<div class="wh rv"><h2 class="disp">Professional<br><span class="out">learning</span></h2><p>Certificates and programmes, listed once with their own issuer. Internship certificates sit with the internships in Experience.</p></div>
+<div class="gal">
+<div class="cp a rv"><div class="plate" data-img="" data-cap="OpenAI Academy · OpenAI AI Foundations Certified"><span class="ph2">Certificate image to be added</span></div><p class="is">OpenAI Academy</p><h3>OpenAI AI Foundations Certified</h3></div>
+<div class="cp b rv" style="--d:.1s"><div class="plate" data-img="" data-cap="NCEAC – HEC Cohort · Generative &amp; Agentic AI Training Program"><span class="ph2">Certificate image to be added</span></div><p class="is">NCEAC – HEC Cohort</p><h3>Generative &amp; Agentic AI Training Program</h3></div>
+<div class="cp c rv"><div class="plate" data-img="" data-cap="Saylani Mass IT Training (SMIT) · AI &amp; Data Science Program"><span class="ph2">Certificate image to be added</span></div><p class="is">Saylani Mass IT Training (SMIT)</p><h3>AI &amp; Data Science Program</h3></div>
+<div class="cp d rv" style="--d:.1s"><div class="plate" data-img="" data-cap="Cisco Networking Academy · Networking &amp; Cybersecurity Foundations"><span class="ph2">Certificate image to be added</span></div><p class="is">Cisco Networking Academy</p><h3>Networking &amp; Cybersecurity Foundations</h3></div>
+</div></div></section>
+
+<section id="beyond"><span class="ghost" aria-hidden="true">07</span><div class="w">
+<div class="chap rv"><b>07</b><span>Beyond coursework</span><i></i></div>
+<div class="bg2"><div class="rv"><h2 class="disp">Beyond<br><span class="out">the syllabus.</span></h2>
+<div class="blk"><h3>Startup thinking.</h3><p class="m amb" style="margin:.5rem 0 0">National Idea Bank · Pre-Incubation Program applicant</p><p>Smart Chowkidar AI is a startup concept for automated neighbourhood and commercial security, developed for Pakistan’s National Idea Bank.</p></div>
+<div class="blk"><h3>Parallel computing, hands-on.</h3><p>High-performance multi-threaded labs in C/C++ and OpenMP, covering parallel loops, thread synchronization and performance benchmarking.</p></div></div>
+<div class="nb rv"><div class="nh" style="display:flex;justify-content:space-between;padding:.8rem 1rem;border-bottom:1px solid var(--line2);font:.72rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)"><span>Lab notebook</span><span>Security &amp; networks</span></div>
+<div class="lr"><span class="k">L01</span><b>Encryption</b><span>OpenSSL (AES/DES), bcrypt, VeraCrypt</span></div>
+<div class="lr"><span class="k">L02</span><b>Network security</b><span>Cisco Packet Tracer: Extended ACLs, DHCP Snooping, IP Source Guard</span></div>
+<div class="lr"><span class="k">L03</span><b>Host security</b><span>Windows Firewall rules, Sysmon event logging</span></div>
+<div class="lr"><span class="k">L04</span><b>Email security</b><span>SPF, DKIM, DMARC analysis</span></div></div></div>
+</div></section>
+
+<section id="contact"><div class="w cl">
+<div class="chap rv"><b>08</b><span>Connection</span><i></i></div>
+<h2 class="disp rv"><span>Let’s build</span><span class="in2">something</span><span class="out">useful.</span></h2>
+<a class="em rv" href="mailto:alishbakhaninbox803@gmail.com">alishbakhaninbox803@gmail.com <span class="arrow">↗</span></a>
+<div class="cr rv"><a class="btn" href="https://github.com/alishbakhaninbox803-coder" rel="noopener" target="_blank">GitHub</a><a class="btn" href="https://www.linkedin.com/in/alishba-aziz-0b0bb4342/" rel="noopener" target="_blank">LinkedIn</a><button class="btn cvb" id="cvb2" type="button" aria-haspopup="dialog">View CV</button></div>
+<div class="cf rv"><div><p class="m amb" style="margin:0 0 .8rem">OR WRITE HERE</p><p class="note">Reach out about internships, AI and software engineering roles, or collaboration on projects. The form opens your email app with the message ready to send.</p></div>
+<form id="f" novalidate>
+<label>Name<input id="n" autocomplete="name" required></label>
+<label>Email<input id="e" type="email" autocomplete="email" required></label>
+<label>Message<textarea id="b" rows="4" required></textarea></label>
+<button class="btn p" id="s" type="submit" style="justify-self:start">Open in my email app</button>
+<p id="msg" role="status" aria-live="polite" class="m"></p>
+</form></div></div></section>
+</main>
+<footer><div class="w m"><span>© 2026 Alishba Aziz · Hyderabad, Sindh, Pakistan</span><span><a href="https://github.com/alishbakhaninbox803-coder" rel="noopener" target="_blank">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/alishba-aziz-0b0bb4342/" rel="noopener" target="_blank">LinkedIn</a> &nbsp;·&nbsp; <a href="#top">Back to top ↑</a></span></div></footer>
+
+
+<dialog id="cvd" aria-labelledby="cvt"><div class="cvh"><div><p class="m t3" style="margin:0">Curriculum vitae</p><h2 id="cvt">View or download</h2></div><button class="cvx" id="cvx" type="button" aria-label="Close">×</button></div>
+<p class="cvs">My CV as a one-page PDF.</p>
+<ul class="cvl"><li class="cvo"><div><h3>Alishba Aziz — CV</h3><p class="m amb">AI &amp; Computer Vision · Full-Stack Development</p><p>One page: summary, experience, projects, education, certifications and skills.</p></div>
+<div class="cva"><a class="btn p" href="cv/Alishba_Aziz_CV.pdf" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> View CV</a><a class="btn" href="cv/Alishba_Aziz_CV.pdf" download="Alishba_Aziz_CV.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg> Download</a></div></li></ul></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// ---- CV chooser ----
+const cvd=document.getElementById("cvd");
+document.getElementById("cvb").onclick=()=>cvd.showModal();
+document.getElementById("cvx").onclick=()=>cvd.close();
+cvd.addEventListener("click",e=>{if(e.target===cvd)cvd.close()});
+
+// ---- nav ----
+const mb=document.getElementById("mb"),nav=document.getElementById("nav");
+mb.onclick=()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+nav.querySelectorAll("a").forEach(a=>a.onclick=()=>{nav.classList.remove("open");mb.setAttribute("aria-expanded",false)});
+const secs=[...document.querySelectorAll("main section[id]")];
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe&&secs.forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe(s));
+
+// ---- contact: no backend here, so this opens the visitor's email app; it never claims a send ----
+const f=document.getElementById("f"),msg=document.getElementById("msg");
+f.onsubmit=e=>{e.preventDefault();let ok=true;
+[["n"],["e"],["b"]].forEach(([i])=>{const el=document.getElementById(i);const bad=!el.checkValidity();el.setAttribute("aria-invalid",bad);if(bad&&ok){el.focus();ok=false}});
+if(!ok){msg.textContent="Please fill in your name, a valid email and a message.";return}
+msg.textContent="Opening your email app. Press send there to deliver the message.";
+location.href="mailto:alishbakhaninbox803@gmail.com?subject="+encodeURIComponent("Portfolio message from "+n.value)+"&body="+encodeURIComponent(b.value+"\n\n"+n.value+" ("+e.target.e.value+")")};
+
+// ---- chapters: reveal, progress, spotlight, certificate viewer ----
+document.documentElement.classList.add("js");
+const rmq=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rvIO.unobserve(e.target)}}),{rootMargin:"0px 0px -10% 0px",threshold:.06});
+document.querySelectorAll(".rv").forEach(el=>rvIO.observe(el));
+const pgb=document.getElementById("pg"),tlEl=document.querySelector(".tl");let tick2=0;
+function onScroll(){tick2=0;const d=document.documentElement,m=d.scrollHeight-innerHeight;pgb.style.transform="scaleX("+(m>0?scrollY/m:0)+")";
+if(tlEl){const r=tlEl.getBoundingClientRect();tlEl.style.setProperty("--p",Math.min(1,Math.max(0,(innerHeight*.62-r.top)/r.height)).toFixed(4))}}
+addEventListener("scroll",()=>{if(!tick2)tick2=requestAnimationFrame(onScroll)},{passive:true});addEventListener("resize",onScroll);onScroll();
+if(!rmq&&matchMedia("(hover:hover)").matches)document.querySelectorAll(".stage").forEach(s=>s.addEventListener("pointermove",e=>{const r=s.getBoundingClientRect();s.style.setProperty("--mx",(e.clientX-r.left)+"px");s.style.setProperty("--my",(e.clientY-r.top)+"px")}));
+document.getElementById("cvb2").onclick=()=>cvd.showModal();
+// enlargeable images (certificates and project screenshots)
+function openLb(src,cap){let d=document.getElementById("lb");if(!d){d=document.createElement("dialog");d.id="lb";d.setAttribute("aria-label","Enlarged image");d.innerHTML='<img alt=""><p class="m t3" style="margin:.8rem 0 0"></p><form method="dialog"><button class="btn" style="margin-top:1rem">Close</button></form>';document.body.append(d);d.addEventListener("click",ev=>{if(ev.target===d)d.close()})}
+const im=d.querySelector("img");im.src=src;im.alt=cap||"";d.querySelector("p").textContent=cap||"";d.showModal()}
+document.querySelectorAll(".plate[data-img]").forEach(p=>{const src=p.dataset.img;if(!src)return;
+const im=new Image();im.src=src;im.alt=p.dataset.cap||"Certificate";im.loading="lazy";p.querySelector(".ph2")?.remove();p.prepend(im);
+const b=document.createElement("button");b.type="button";b.className="vw";b.textContent="View larger";p.append(b);
+p.addEventListener("click",()=>openLb(src,im.alt))});
+document.querySelectorAll("[data-zoom]").forEach(el=>el.addEventListener("click",()=>openLb(el.dataset.zoom,el.dataset.cap)));
+document.querySelectorAll(".shot[data-zoom]").forEach(el=>{el.tabIndex=0;el.setAttribute("role","button");el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLb(el.dataset.zoom,el.dataset.cap)}})});
+
+// ---- hero: silk ribbons of light, crossing in a figure-eight ----
+(()=>{const cv=document.getElementById("cv"),host=document.getElementById("top"),rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+if(!window.THREE)return;
+const small=Math.min(innerWidth,innerHeight)<600,SEG=small?220:380,ROW=10;
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:"high-performance"});
+R.setPixelRatio(Math.min(devicePixelRatio,small?1.5:2));R.setClearColor(0,0);
+const Sc=new THREE.Scene(),C=new THREE.PerspectiveCamera(40,1,.1,60);C.position.z=11;
+const G=new THREE.Group();Sc.add(G);
+const U={t:{value:0},m:{value:new THREE.Vector3(99,99,0)},inf:{value:0}};
+const common=`uniform float uT,uInf,uPh,uW,uTw,uA,uZ;uniform vec3 uM;
+vec3 Cv(float u){float s=(u-.5)*2.;return vec3(s*5.2,sin(s*2.5+uPh+uT*.6)*uA*(1.-.25*s*s)+s*.5,cos(s*1.8+uPh*1.3-uT*.4)*uZ);}
+vec3 bend(vec3 p){vec3 d=p-uM;float f=exp(-dot(d.xy,d.xy)*.28)*uInf;p.xy+=vec2(-d.y,d.x)*f*.32;p.z+=f*1.3;p.xy+=d.xy*f*.12;return p;}
+float lit(vec3 p,vec3 q){return .92+.08*sin(p.x*.45+p.y*.3-uT*1.6)+.3*exp(-dot(q.xy-uM.xy,q.xy-uM.xy)*.28)*uInf;}`;
+// ribbon surface: [phase, width, twist, amplitude, z-depth, brightness]
+const cfg=[[0,1.15,4,1.5,.9,1],[.55,.8,3.4,1.3,1,.8],[1.1,.55,5,1.7,.8,.65],[3.14,1,3.8,1.4,.9,.8],[3.7,.5,4.6,1.6,.9,.55]];
+const vs=common+`attribute float aU,aV;varying float vU,vV,vF,vL;
+void main(){float e=.004;vec3 c=Cv(aU),T=normalize(Cv(aU+e)-Cv(aU-e));
+vec3 B=normalize(cross(T,vec3(0.,1.,.15)));vec3 N=cross(B,T);float ang=(aU-.5)*uTw+uPh;vec3 sd=B*cos(ang)+N*sin(ang);
+float w=uW*(.3+.7*pow(sin(3.14159*aU),.7));vec3 p=c+sd*(aV-.5)*2.*w;vec3 q=bend(p);vec4 mv=modelViewMatrix*vec4(q,1.);
+vF=abs(dot(normalize(normalMatrix*cross(sd,T)),normalize(-mv.xyz)));vL=lit(p,q);vU=aU;vV=aV;gl_Position=projectionMatrix*mv;}`;
+const fs=`uniform float uT,uBr;varying float vU,vV,vF,vL;
+void main(){float edge=pow(abs(vV-.5)*2.,3.5),streak=exp(-pow((vV-.38)*9.,2.)),trav=.5+.5*sin(vU*9.-uT*3.);
+float fade=smoothstep(0.,.12,vU)*smoothstep(1.,.88,vU);
+float a=(.09+.8*edge+.9*streak*(.4+.6*trav))*(.4+.6*vF)*fade*vL*uBr;
+vec3 col=mix(vec3(.88,.07,.12),vec3(1.,.27,.27),clamp(edge*.8+streak*.6,0.,1.));col=mix(col,vec3(1.,.60,.56),clamp(streak*trav*.9,0.,1.));
+gl_FragColor=vec4(col*a,a);}`;
+const gU=new Float32Array((SEG+1)*(ROW+1)),gV=new Float32Array(gU.length),idx=[];
+for(let i=0,k=0;i<=SEG;i++)for(let j=0;j<=ROW;j++,k++){gU[k]=i/SEG;gV[k]=j/ROW;if(i<SEG&&j<ROW){const a=k,b=k+1,c=k+ROW+1,d=k+ROW+2;idx.push(a,b,c,b,d,c)}}
+const geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.BufferAttribute(new Float32Array(gU.length*3),3));
+geo.setAttribute("aU",new THREE.BufferAttribute(gU,1));geo.setAttribute("aV",new THREE.BufferAttribute(gV,1));geo.setIndex(idx);geo.boundingSphere=new THREE.Sphere(new THREE.Vector3(),30);
+const mk=(c,vsh,fsh,extra)=>new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending,vertexShader:vsh,fragmentShader:fsh,
+uniforms:Object.assign({uT:U.t,uM:U.m,uInf:U.inf,uPh:{value:c[0]},uW:{value:c[1]},uTw:{value:c[2]},uA:{value:c[3]},uZ:{value:c[4]},uBr:{value:c[5]}},extra||{})});
+cfg.forEach(c=>G.add(new THREE.Mesh(geo,mk(c,vs,fs))));
+// sparkles drifting near the ribbons
+const NP=small?60:130,sU=new Float32Array(NP),sR=new Float32Array(NP*3);
+for(let i=0;i<NP;i++){sU[i]=.12+Math.random()*.76;sR.set([Math.random(),Math.random(),Math.random()],i*3)}
+const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(new Float32Array(NP*3),3));
+pg.setAttribute("aU",new THREE.BufferAttribute(sU,1));pg.setAttribute("aR",new THREE.BufferAttribute(sR,3));pg.boundingSphere=new THREE.Sphere(new THREE.Vector3(),30);
+const pv=common+`attribute float aU;attribute vec3 aR;varying float vA;
+void main(){vec3 p=Cv(aU)+(aR-.5)*vec3(1.4,2.2,1.6);vec3 q=bend(p);vec4 mv=modelViewMatrix*vec4(q,1.);
+vA=(.25+.5*aR.y)*(.85+.15*sin(uT*6.+aR.z*30.))*lit(p,q)*smoothstep(0.,.15,aU)*smoothstep(1.,.85,aU);gl_PointSize=(1.6+aR.x*3.2)*mix(1.,11./-mv.z,.2);gl_Position=projectionMatrix*mv;}`;
+const pf=`varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,0.,d);a*=a*vA;gl_FragColor=vec4(vec3(1.,.46,.42)*a,a);}`;
+G.add(new THREE.Points(pg,mk([.2,1,3,1.5,.9,1],pv,pf)));
+// layout: bleeds off the right edge on wide screens; sits behind the text on phones
+let w=1,h=1,bs=1,bx=0,by=0,T0=0;
+const size=()=>{w=host.clientWidth;h=host.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();
+ const hh=Math.tan(.349)*11,hw=hh*C.aspect;
+ if(w>900){G.scale.setScalar(Math.min(1.3,Math.max(.95,w/1150)));G.position.set(hw*.34,-hh*.04,0);G.rotation.z=-.14}
+ else{G.scale.setScalar(Math.max(.7,Math.min(1,w/420)));G.position.set(0,-hh*.04,0);G.rotation.z=-1.1}
+ bs=G.scale.x;bx=G.position.x;by=G.position.y;draw()};
+addEventListener("resize",size);
+let nx=0,ny=0,tx=0,ty=0,last=-1e5,vis=true,raf=0;const v3=new THREE.Vector3();
+addEventListener("pointermove",e=>{const r=host.getBoundingClientRect();nx=(e.clientX-r.left)/w*2-1;ny=-((e.clientY-r.top)/h*2-1);last=performance.now()});
+function draw(){R.render(Sc,C)}
+function tick(ms){if(!vis||document.hidden){raf=0;return}
+ if(!T0)T0=ms;const e=Math.min(1,(ms-T0)/3400),ee=1-Math.pow(1-e,3);
+ U.t.value=ms*.00012;
+ const act=performance.now()-last<1800&&Math.abs(nx)<1.2&&Math.abs(ny)<1.2;
+ U.inf.value+=((act?1:0)-U.inf.value)*(act?.05:.018);
+ tx+=((act?nx*.18:0)-tx)*.035;ty+=((act?ny*.1:0)-ty)*.035;
+ G.rotation.y=Math.sin(ms*.00005)*.07+tx;G.rotation.x=ty+Math.sin(ms*.00004)*.025;
+ G.position.set(bx+Math.sin(ms*.00006)*.08,by+Math.cos(ms*.00005)*.06,0);
+ G.scale.setScalar(bs*(.95+.05*ee));G.updateMatrixWorld();
+ const hh=Math.tan(.349)*11;v3.set(nx*hh*C.aspect,ny*hh,0);G.worldToLocal(v3);U.m.value.copy(v3);
+ draw();raf=requestAnimationFrame(tick)}
+const go=()=>{if(vis&&!raf&&!rm)raf=requestAnimationFrame(tick)};
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;go()}).observe(host);
+document.addEventListener("visibilitychange",go);
+size();if(rm){U.t.value=40;draw()}else go();
+})();
+</script>
+</body>
+</html>
